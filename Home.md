@@ -4,6 +4,9 @@
 在[Node.js官网](http://nodejs.org/download)下载并安装Node.js 0.10+版本  
 ### 2.安装TypeScript：
 命令行运行`npm install -g typescript`，TypeScript官网：http://www.typescriptlang.org/
+
+对于ActionScript3.0开发人员来说，可以参考 [这篇文章](http://www.nshen.net/article/2013-05-18/as3-to-typescript) 查看如何从ActionScript3.0迁移到TypeScript
+
 ### 3.安装一个JavaScript IDE，推荐SublimeText或WebStorm
 #### SublimeText
 #### WebStorm
