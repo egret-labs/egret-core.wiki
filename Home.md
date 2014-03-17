@@ -2,8 +2,8 @@
 ## 如何配置egret开发环境
 ### 1.安装nodejs开发环境：
 在[Node.js官网](http://nodejs.org/download)下载并安装Node.js 0.10+版本  
-
 在MacOS下，请在安装Node.js之前安装 XCode 和 XCode Command Line Tool
+在命令行中执行 node 和 npm，如果不提示找不到命令，则表示安装成功
 
 ### 2.安装TypeScript：
 命令行运行`npm install -g typescript`安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
