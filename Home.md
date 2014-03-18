@@ -15,3 +15,11 @@
 #### WebStorm
 安装WebStorm7开发环境：
 [官方下载地址](http://www.jetbrains.com/webstorm/)
+
+### 4.安装一个HTTP服务器
+MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppServ
+未来Egret将会集成基于Node.js的HTTP服务
+
+### 5.运行Egret Demo
+将Egret检出至HTTP服务器的目录层级下
+在浏览器中打开 http://localhost/egret/examples/index.html
