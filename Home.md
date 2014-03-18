@@ -25,3 +25,11 @@ MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppSe
 ### 5.运行Egret Demo
 将Egret检出至HTTP服务器的目录层级下
 在浏览器中打开 http://localhost/egret/examples/index.html
+
+### 6.调试Egret Web App
+在PC端，推荐使用Chrome浏览器进行调试
+* 打开Chrome浏览器
+* 设置->工具->JavaScript控制台
+* 在JavaScript控制台（右下角）设置（齿轮图标）-> 常用 -> 禁用浏览器缓存
+
+当进行好上述设置之后，只要JavaScript控制台处于打开状态，就不会有浏览器缓存，方便调试
