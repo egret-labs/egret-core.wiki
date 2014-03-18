@@ -3,10 +3,12 @@
 ### 1.安装nodejs开发环境：
 在[Node.js官网](http://nodejs.org/download)下载并安装Node.js 0.10+版本  
 在MacOS下，请在安装Node.js之前安装 XCode 和 XCode Command Line Tool
-在命令行中执行 node 和 npm，如果不提示找不到命令，则表示安装成功
+在命令行中执行 node 和 npm，确认安装成功
 
 ### 2.安装TypeScript：
 命令行运行`npm install -g typescript`安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
+MacOS用戶注意使用sudo命令确保权限，安装成功后，执行 `tsc`命令，确认安装成功
+
 
 对于ActionScript3.0开发人员来说，可以参考 [这篇文章](http://www.nshen.net/article/2013-05-18/as3-to-typescript) 查看如何从ActionScript3.0迁移到TypeScript
 
