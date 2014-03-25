@@ -20,6 +20,7 @@ MacOS用戶注意使用sudo命令确保权限
 #### WebStorm
 安装WebStorm7开发环境：
 [官方下载地址](http://www.jetbrains.com/webstorm/)
+> 目前在WebStorm中的FileWatcher存在一个BUG，所以在WebStorm中请勿开启FileWatcher进行自动编译
 
 ### 4.安装一个HTTP服务器
 MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppServ
