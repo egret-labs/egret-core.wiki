@@ -6,7 +6,7 @@
 在命令行中执行 node 和 npm，确认安装成功
 #### Node.js安装失败解决方案FAQ
 * 部分MacOS 安装nodejs的pkg安装包时会显示安装失败，可以通过下载nodejs源代码手动编译解决
-* TODO:DOM
+* 部分Windows安装完成后直接在cmd里输入node和npm，可能会提示找不到该命令。是由于新增的Path路径需要重启才能生效。重启或使用node和npm的绝对路径来运行命令即可。
 
 
 
