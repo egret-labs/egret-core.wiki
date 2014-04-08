@@ -31,6 +31,9 @@ MacOS用戶注意使用sudo命令确保权限
 MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppServ
 未来Egret将会集成基于Node.js的HTTP服务
 
+### 5.编译Egret项目
+参见[这篇文章](/tools/README.md)
+
 ### 5.运行Egret Demo
 将Egret检出至HTTP服务器的目录层级下
 在浏览器中打开 http://localhost/egret/examples/index.html
