@@ -32,7 +32,7 @@ MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppSe
 未来Egret将会集成基于Node.js的HTTP服务
 
 ### 5.编译Egret项目
-参见[这篇文章](/egret/tools/README.md)
+参见[这篇文章](https://github.com/egret-team/egret/blob/master/tools/README.md)
 
 ### 5.运行Egret Demo
 将Egret检出至HTTP服务器的目录层级下
