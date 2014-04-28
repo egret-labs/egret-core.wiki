@@ -1,6 +1,9 @@
-## Egret 新人100问
+## Egret Framework 新人100问
 
-### 1. Egret是什么
+### 1. Egret Framework 是什么
+Egret Framework是一款使用TypeScript语言构建的开源免费的移动游戏框架。
+
+您可以通过访问[Egret官方站点](http://www.egret-labs.org)了解更多信息。
 
 ### 2. TypeScript是什么
 TypeScript是一种由微软开发的自由和开源的编程语言。它是JavaScript的一个超集，而且本质上向这个语言添加了可选的静态类型和基于类的面向对象编程。
