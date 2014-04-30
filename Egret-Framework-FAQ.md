@@ -1,4 +1,4 @@
-## Egret Framework 新人100问
+## Egret Framework 新人问答集
 
 ### 1. Egret Framework 是什么
 Egret Framework是一款使用TypeScript语言构建的开源免费的移动游戏框架。
