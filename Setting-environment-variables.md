@@ -1,13 +1,15 @@
 设置环境变量
 ==================
 
+
+在本文中，{your_egret_path}代表您的egret文件夹所在的绝对路径，如 ```/Users/apple/egret``` 或 ```C:\egret```
 ### Mac OS
 
 ##### 步骤一
 
 打开一个新的终端，编辑 ~/.bash_profile文件，在其最下添加以下文本
 ```
-export EGRET_PATH={your_egret_path}
+export EGRET_PATH={your_egret_path}   
 ```
 
 > 以vim为例，详细流程如下
