@@ -2,7 +2,10 @@
 ==================
 
 ### Mac OS
-* 打开一个新的终端，编辑 ~/.bash_profile文件，在其最下添加以下文本
+
+##### 步骤一
+
+打开一个新的终端，编辑 ~/.bash_profile文件，在其最下添加以下文本
 ```
 export EGRET_PATH={your_egret_path}
 ```
@@ -17,7 +20,8 @@ export EGRET_PATH={your_egret_path}
 > * 输入 ``` :wq ``` 进行保存-退出操作 
 
 
-* 关闭并重新打开一个新的终端，执行以下命令
+##### 步骤二
+关闭并重新打开一个新的终端，执行以下命令
 ```
 echo $EGRET_PATH
 ```
