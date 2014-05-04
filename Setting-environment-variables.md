@@ -8,8 +8,8 @@ export EGRET_PATH={your_egret_path}
 ```
 
 > 以vim为例，详细流程如下
-> 1. 打开一个新的终端
-> 2. 输入 ``` vim ~/.bash_profile，打开该文件
+> * 打开一个新的终端
+> * 输入 ``` vim ~/.bash_profile```，打开该文件
 > 3. 输入 ```i```，进入编辑模式（左下角有 INSERT 提示）
 > 4. 将光标通过方向键移动至文件末行
 > 5. 输入``` export EGRET_PATH={your_egret_path} ```
