@@ -10,11 +10,11 @@ export EGRET_PATH={your_egret_path}
 > 以vim为例，详细流程如下
 > * 打开一个新的终端
 > * 输入 ``` vim ~/.bash_profile```，打开该文件
-> 3. 输入 ```i```，进入编辑模式（左下角有 INSERT 提示）
-> 4. 将光标通过方向键移动至文件末行
-> 5. 输入``` export EGRET_PATH={your_egret_path} ```
-> 6. 按ESC键，退出编辑模式
-> 7. 输入 ``` :wq ``` 进行保存-退出操作 
+> * 输入 ```i```，进入编辑模式（左下角有 INSERT 提示）
+> * 将光标通过方向键移动至文件末行
+> * 输入``` export EGRET_PATH={your_egret_path} ```
+> * 按ESC键，退出编辑模式
+> * 输入 ``` :wq ``` 进行保存-退出操作 
 
 
 * 关闭并重新打开一个新的终端，执行以下命令
