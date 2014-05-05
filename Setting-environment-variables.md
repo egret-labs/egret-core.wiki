@@ -36,5 +36,5 @@ echo $EGRET_PATH
 * 在“变量名”一栏输入“EGRET_PATH”（不含引号）。
 * 在“变量值”一栏输入以下文本：
 ```
-{your_egret_path}
+your_egret_path
 ```
