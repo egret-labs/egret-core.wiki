@@ -17,3 +17,6 @@ TypeScript扩展了 JavaScript 的句法，所以任何现有的JavaScript程序
 ### 4. TypeScript 和 ActionScript 3.0 有什么区别
 
 ### 5. TypeScript 和 JavaScript 有什么区别
+
+### 6. 采用TypeScript作为开发语言，调试时是调试TypeScript还是JavaScript ?
+在默认情况下是 JavaScript ，也可以通过在 tsc 中添加 --sourcemap 参数来创建映射文件，浏览器会对其自动加载、自动解析，实现可以调试TypeScript的功能
