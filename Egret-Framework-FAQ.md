@@ -22,4 +22,7 @@ TypeScript扩展了 JavaScript 的句法，所以任何现有的JavaScript程序
 在默认情况下是 JavaScript ，也可以通过在 tsc 中添加 --sourcemap 参数来创建映射文件，浏览器会对其自动加载、自动解析，实现可以调试TypeScript的功能
 
 ### 7. 我完全不了解Div/CSS等知识，如何使用Egret开发
-Egret并不是使用 Div/CSS 来进行绘制的，而是将全部元素绘制到一个Canvas上，几乎全部元素都显示在这个Canvas中，所以开发人员完全无需了解Div/CSS的知识
+Egret并不是使用 Div/CSS 来进行绘制，而是将全部元素绘制到一个Canvas上，几乎全部元素都显示在这个Canvas中，所以开发人员完全无需了解Div/CSS的知识。
+
+### 8. Egret跟JQuery是类似的吗，能用来开发网页吗？
+Egret是一个跨平台游戏框架，与JQuery等操作HTML标签的网页框架不是同一类型。Egret所有的代码都在一个Canvas区域内绘制呈现，并不操作任何HTML标签或CSS，所以不适用于网页开发。
