@@ -12,9 +12,9 @@
 `npm install -g typescript`
 安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
 
-MacOS用戶注意使用sudo命令确保权限
+MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` 命令确保权限
 
-安装成功后，执行 `tsc`命令，确认安装成功
+安装成功后，执行 `tsc`命令，如果没有提示找不到该命令，则表明安装成功
 
 ### 3.安装一个JavaScript IDE，推荐 WebStorm
 安装WebStorm开发环境：
