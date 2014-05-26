@@ -23,7 +23,8 @@ MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` �
 
 ### 4.安装一个HTTP服务器（可选）
 MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppServ
-用户也可以跳过这个步骤，使用Egret内置的基于Node.js的简单HTTP服务器。
+
+用户也可以跳过这个步骤，使用Egret内置的基于Node.js的简单HTTP服务器。但是为了保证更好的开发体验，Egret建议用户安装上述较为成熟的HTTP服务器
 
 ### 5.安装 Chrome 浏览器（可选）
 在PC端，推荐使用Chrome浏览器进行调试
