@@ -36,7 +36,7 @@ Egret Command Line Tools简称简称Egret CLT，是用于创建、编译Egret项
 在系统的任意目录下执行以下脚本
 ``` egret create HelloEgret ```
 
-> 参与 Egret Prerelease 的开发者请在执行脚本前，删除 EGRET_PATH 环境变量
+> 参与 Egret Prerelease 的开发者请在执行脚本前，删除 EGRET_PATH 环境变量，并重启终端
 
 #### 步骤三：运行项目
 执行以下脚本
