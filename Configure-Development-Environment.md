@@ -1,13 +1,16 @@
 ### 1.安装nodejs开发环境：
 在[Node.js官网](http://nodejs.org/download)下载并安装Node.js 0.10+版本  
 
-在命令行中执行 ```node``` 和 ```npm```，若未提示找不到命令，则表示安装成功
+安装成功后，启动命令行，并执行 ```node``` 和 ```npm```，若未提示找不到命令，则表示安装成功
+
 #### Node.js安装失败解决方案
 * 部分MacOS 安装nodejs的pkg安装包时会显示安装失败，可以通过下载nodejs源代码手动编译解决
 * 部分Windows安装完成后直接在cmd里输入node和npm，可能会提示找不到该命令。是由于新增的Path路径需要重启才能生效。重启或使用node和npm的绝对路径来运行命令即可。
 
 ### 2.安装TypeScript：
-命令行运行`npm install -g typescript`安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
+命令行运行
+`npm install -g typescript`
+安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
 
 MacOS用戶注意使用sudo命令确保权限
 
