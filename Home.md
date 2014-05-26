@@ -8,7 +8,7 @@
 * 您可以访问[这里](https://github.com/NeoGuo/html5-documents/tree/master/egret) 获取 Egret 的常用功能介绍和入门文档
 
 ## 内容反馈
-您可以在 [Egret Issue Page](https://github.com/egret-team/egret/issues) 或[我们的开发者论坛](http://bbs.egret-labs.org)报告您所发现的问题以及改进建议。
+您可以在 [Egret Issue Page](https://github.com/egret-team/egret/issues) 或 [开发者论坛](http://bbs.egret-labs.org) 报告您所发现的问题以及改进建议。
 
 为了保证您提出的问题可以得到快速反馈，请您在提交问题前确认一下几点：
 * 浏览 Issue 页面，尽可能确认您的问题未必其他开发者反馈过
