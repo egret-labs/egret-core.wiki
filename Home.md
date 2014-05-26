@@ -7,6 +7,12 @@
 ## 入门文档
 * 您可以访问[这里](https://github.com/NeoGuo/html5-documents/tree/master/egret) 获取 Egret 的常用功能介绍和入门文档
 
+## 进阶教程
+#### 使用 Egret GUI 系统创建流式布局界面
+#### 使用 Egret 的资源加载机制
+#### 高性能 Egret 游戏指南
+#### Egret Native 解决方案概述
+
 ## 内容反馈
 您可以在 [Egret Issue Page](https://github.com/egret-team/egret/issues) 或 [开发者论坛](http://bbs.egret-labs.org) 报告您所发现的问题以及改进建议。
 
