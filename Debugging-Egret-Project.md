@@ -1,4 +1,3 @@
-
 ### 如何使用 Chrome调试 Egret应用
 * 确认 Chrome是您的默认浏览器
 * 执行 ``` egret startserver egret-examples ``` 打开测试项目
@@ -6,7 +5,7 @@
 * 设置->工具->JavaScript控制台，然后您可以看到以下效果
 ![](images/Debugging-Egret-Project-1.png)
 
-* 为了保证最佳体验，请按住红色区域，切换控制台面板的位置为下图所示
+* 为了保证最佳体验，请按住右下角的控制台面板按钮，切换控制台面板的位置为下图所示
 
 ![](images/Debugging-Egret-Project-2.png)
 
