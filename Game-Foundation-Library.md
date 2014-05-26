@@ -1,1 +1,1 @@
-[Egret](wiki/Egret-Command-Line-Tools)
+[Egret](Egret-Command-Line-Tools)
