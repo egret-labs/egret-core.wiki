@@ -1,3 +1,7 @@
+如何
+
+![test](images/Debugging-Egret-Project-1.png)
+
 ### 如何禁用浏览器缓存
 * 打开Chrome浏览器
 * 设置->工具->JavaScript控制台
