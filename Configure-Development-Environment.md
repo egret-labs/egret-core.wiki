@@ -19,7 +19,7 @@ MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` �
 ### 3.安装一个JavaScript IDE，推荐 WebStorm
 安装WebStorm开发环境：
 [官方下载地址](http://www.jetbrains.com/webstorm/)
-> 请务必关闭所以在WebStorm中请勿开启FileWatcher进行自动编译
+> 在WebStorm中，请勿开启FileWatcher进行自动编译
 
 ### 4.安装一个HTTP服务器（可选）
 MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppServ
