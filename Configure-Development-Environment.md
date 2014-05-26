@@ -27,7 +27,7 @@ MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppSe
 用户也可以跳过这个步骤，使用Egret内置的基于Node.js的简单HTTP服务器。但是为了保证更好的开发体验，Egret建议用户安装上述较为成熟的HTTP服务器
 
 ### 5.安装 Chrome 浏览器（可选）
-在PC端，推荐使用Chrome浏览器进行调试
+Egret可以运行在绝大多数的现代浏览器上，但是 Egret 目前推荐开发者使用 Chrome 作为主要的开发和调试环境。
 * 打开Chrome浏览器
 * 设置->工具->JavaScript控制台
 * 在JavaScript控制台（右下角）设置（齿轮图标）-> 常用 -> 禁用浏览器缓存
