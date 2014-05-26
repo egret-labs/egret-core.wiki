@@ -9,6 +9,15 @@
 
 ![](images/Debugging-Egret-Project-2.png)
 
+* 您可以通过 JavaScript控制台来查看控制台输出，以及进行断点级别的调试
+
+### 如何在控制台输出
+* 在 JavaScript / TypeScript 代码中输入 ```console.log ("Hello,World");```即可
+
+### 如何进行断点调试
+* 在 JavaScript 控制台中打开 source 面板
+* 打开特定的源代码文件，双击特定代码行，进行断点调试
+
 ### 如何禁用浏览器缓存
 * 打开Chrome浏览器
 * 设置->工具->JavaScript控制台
