@@ -42,6 +42,7 @@ Egret Command Line Tools简称简称Egret CLT，是用于创建、编译Egret项
 该脚本会在当前目录下启动一个HTTP Server（默认端口3000），并打开默认浏览器运行项目
 
 > 请确认您的默认浏览器支持 HTML5标准，Egret建议开发者采用 Chrome 作为默认浏览器
+> 开发者也可以通过自己的HTTP服务器运行 Egret 项目
 
 
 #### 项目结构
