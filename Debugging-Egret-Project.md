@@ -1,7 +1,9 @@
 ### 如何使用 Chrome调试 Egret应用
 * 确认 Chrome是您的默认浏览器
 * 执行 ``` egret startserver egret-examples ``` 打开测试项目
+
 > 您也可以直接打开 Chrome浏览器，并手动输入url地址
+
 * 设置->工具->JavaScript控制台，然后您可以看到以下效果
 ![](images/Debugging-Egret-Project-1.png)
 
