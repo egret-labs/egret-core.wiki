@@ -22,7 +22,7 @@ MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` �
 > 在WebStorm中，请勿开启FileWatcher进行自动编译
 
 ### 4.安装一个HTTP服务器（可选）
-MacOS用户可以使用系统自带的服务器，Windows用户推荐采用AppServ
+MacOS用户可以使用系统自带的服务器，Windows用户推荐采用[XMAPP](https://www.apachefriends.org/zh_cn/index)
 
 用户也可以跳过这个步骤，使用Egret内置的基于Node.js的简单HTTP服务器。但是为了保证更好的开发体验，Egret建议用户安装上述较为成熟的HTTP服务器
 
