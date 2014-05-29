@@ -33,8 +33,10 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 ### 步骤四：创建新项目
 ``` egret create HelloEgret --runtime native```
 
-#### 步骤五：执行以下脚本
+#### 步骤五：部署打包
+执行以下脚本
 ``` egret publish_to_native HelloEgret ```
+
 如果您已经安装了 Android SDK，并确认您的Android设备与PC相连并打开了USB调试，您的应用会被自动安装进手机中，否则将会在当前目录下生成 apk 文件
 
 
