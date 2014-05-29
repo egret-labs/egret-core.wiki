@@ -17,6 +17,7 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 * 下载apktool
 * 将其添加至环境变量的PATH变量
 * 在命令行执行 ``` apktool ```，确认安装成功
+
 ### 步骤二：安装 Android SDK（可选）
 此步骤非必须，安装 Android SDK 主要是为了实现输出调试日志以及自动安装 apk文件到手机上
 * 下载 Android SDK
