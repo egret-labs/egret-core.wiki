@@ -1,5 +1,5 @@
 # 欢迎您使用 Egret
-## 内容导航
+## 安装配置
 * [如何配置 Egret 开发环境](Configure-Development-Environment)
 * [如何创建一个新的游戏项目](Create-New-Project)
 * [如何调试 Egret 项目](Debugging-Egret-Project)
@@ -14,7 +14,8 @@
 #### 使用 Egret GUI 系统创建流式布局界面
 #### 使用 Egret 的资源加载机制
 #### 高性能 Egret 游戏指南
-#### Egret Native 解决方案概述
+#### Egret Native 解决方案
+* [概述](A Introduction To Egret Native Solution)
 
 ## 内容反馈
 您可以在 [Egret Issue Page](https://github.com/egret-team/egret/issues) 或 [开发者论坛](http://bbs.egret-labs.org) 报告您所发现的问题以及改进建议。
