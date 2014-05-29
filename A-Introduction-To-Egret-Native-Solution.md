@@ -24,14 +24,21 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 * 将 {Android SDK}/platform-tools/添加至环境变量的PATH变量（可选）
 * 在命令行执行 ``` adb ```，确认安装成功
 
-### 步骤一：创建新项目
+### 步骤三：下载 Egret Android Packager 
+
+### 步骤四：生成一个 Android应用签名
+* 安装 java jdk
+* 执行 ```keytool -genkey```生成一个签名
+
+### 步骤四：创建新项目
 ``` egret create HelloEgret --runtime native```
-### 步骤二：执行以下脚本
+
+### 步骤五：执行以下脚本
 ``` egret publish_to_native HelloEgret ```
+如果您已经安装了 Android SDK，并确认您的Android设备与PC相连并打开了USB调试，您的应用会被自动安装进手机中，否则将会在当前目录下生成 apk 文件
 
 
 
 
 开发规范与注意事项
 ---------------------
-
