@@ -11,6 +11,26 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 ![](images/A-Introduction-To_Egret_native-Solution-1.jpg)
 
 
+部署步骤
+--------------------
+### 步骤一：安装 apktool
+* 下载apktool
+* 将其添加至环境变量的PATH变量
+* 在命令行执行 ``` apktool ```，确认安装成功
+### 步骤二：安装 Android SDK（可选）
+此步骤非必须，安装 Android SDK 主要是为了实现输出调试日志以及自动安装 apk文件到手机上
+* 下载 Android SDK
+* 将 {Android SDK}/platform-tools/添加至环境变量的PATH变量（可选）
+* 在命令行执行 ``` adb ```，确认安装成功
+
+### 步骤一：创建新项目
+``` egret create HelloEgret --runtime native```
+### 步骤二：执行以下脚本
+``` egret publish_to_native HelloEgret ```
+
+
+
+
 开发规范与注意事项
 ---------------------
 
