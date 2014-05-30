@@ -65,6 +65,10 @@ workspace    // egret工作空间
 
 ```
 
+#### 获取更多脚本帮助
+
+执行 ``` egret help ``` 获取脚本帮助文档
+执行 ``` egret help <command> ``` 获取具体 command 的帮助文档
 
 
 更新日志
