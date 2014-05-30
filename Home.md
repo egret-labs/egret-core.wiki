@@ -11,11 +11,10 @@
 * 针对 Flash ActionScript3.0 开发者，Egret 提供了 Flash ActionScript 3.0 API 与 Egret TypeScript API 的[对比参考](http://www.baidu.com)。
 
 ## 进阶教程
-#### 使用 Egret GUI 系统创建流式布局界面
-#### 使用 Egret 的资源加载机制
-#### 高性能 Egret 游戏指南
-#### Egret Native 解决方案
-* [概述](A Introduction To Egret Native Solution)
+* 使用 Egret GUI 系统创建流式布局界面
+* 使用 Egret 的资源加载机制
+* 高性能 Egret 游戏指南
+* [Egret Native 解决方案](A Introduction To Egret Native Solution)
 
 ## 内容反馈
 您可以在 [Egret Issue Page](https://github.com/egret-team/egret/issues) 或 [开发者论坛](http://bbs.egret-labs.org) 报告您所发现的问题以及改进建议。
