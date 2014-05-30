@@ -1,4 +1,7 @@
 # 欢迎您使用 Egret
+
+为了顺利浏览本文，推荐您使用 Chrome 或者 IE10+ 的浏览器
+
 ## 安装配置
 * [如何配置 Egret 开发环境](Configure-Development-Environment)
 * [如何创建一个新的游戏项目](Create-New-Project)
