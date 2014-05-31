@@ -46,4 +46,5 @@ Egret是一个跨平台游戏框架，与JQuery等操作HTML标签的网页框�
 简单说，开发者可以随意使用Egret代码，允许任意修改、重新发布、开发商业软件，唯一的限制是必须保留 Egret-Labs 的版权信息，不允许将 Egret代码中置于顶部的版权信息（ Egret-Labs ）进行随意修改或将其删除。
 
 
-### 10. ActionScript to TypeScript Converter 是否意味着 Flash游戏能通过工具转换直接移植成 Egret游戏？
+### 10. AS3-TS Conversion Tool 是否意味着 Flash游戏能通过工具转换直接移植成 Egret游戏？
+答案是否定的。这个工具不是编译器，只是做简单的语法转换，并不保证转换后的代码100%能运行。因为语言特性和底层API限制，Egret无法做到跟Flash 100%兼容。所以开发者仍然需要学习Egret和TypeScript语法，尤其是注意跟Flash/AS3不兼容的地方。提供此工具主要是为了：快速将AS3里可复用的大量类库代码迁移到基于Egret的TypeScript代码。简而言之它只是一个解决体力活的工具。将绝大部分有规律的语法转换都自动完成(例如自动给变量加上this关键字，转换基本数据类型等)，剩下一小部分报错借助IDE提示，手动调整即可。
