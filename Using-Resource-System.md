@@ -5,7 +5,7 @@ Egret提供了一套默认的资源加载管理模块，在"RES"这个命名空�
 
 ### 2. RES配置文件格式
 这里我们以Egret模板项目的resource.json为例：
->{
+>{<br/>
 "resources":
 	[
 		{"name":"bgImage","type":"img","url":"assets/bg.jpg"},
