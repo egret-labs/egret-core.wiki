@@ -13,7 +13,7 @@ TypeScript扩展了 JavaScript 的句法，所以任何现有的JavaScript程序
 > 以上内容节选自[维基百科](http://zh.wikipedia.org/wiki/TypeScript)
 
 ### 3. 为什么Egret采用TypeScript语言开发
-TypeScript是遵循 下一代 ECMAScript 标准（ ES6 ）的编程语言，而ES6同时也是JavaScript2规范，它通过强类型等更严格的语法检查机制来保证大型项目的可维护性，并且在未来可以无缝过渡到浏览器原生支持的JavaScript2。与此同时，由于 TypeScript 和 Flash ActionScript 3.0 的高度一致性，Egret采用 TypeScript开发也能保证 Flash开发者的最低的迁移成本，。
+TypeScript是遵循 下一代 ECMAScript 标准（ ES6 ）的编程语言，而ES6同时也是JavaScript2规范，它通过强类型等更严格的语法检查机制来保证大型项目的可维护性，并且在未来可以无缝过渡到浏览器原生支持的JavaScript2。与此同时，由于 TypeScript 和 Flash ActionScript 3.0 的高度一致性，Egret采用 TypeScript开发也能保证 Flash开发者的最低的迁移成本。
 
 ### 4. TypeScript 和 ActionScript 3.0 有什么区别
 
