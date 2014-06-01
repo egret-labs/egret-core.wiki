@@ -73,9 +73,6 @@ var texture:egret.Texture = RES.getRes("icons.activity_10");</pre>
 
 这种方式在与GUI的UIAsset无缝桥接时将会非常有用。
 
-        
-RES.getRes("icons")返回的是SpriteSheet对象，而RES.getRes("icons.activity_10")返回的直接是那个子位图的Texture。
-
 ### 6. RES内置了哪些文件类型的解析器？
 目前RES内置支持的文件类型有：
 * **RES.ResourceItem.TYPE_BIN(bin)**：解析为原始的二进制文件
