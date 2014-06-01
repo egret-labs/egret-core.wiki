@@ -11,9 +11,9 @@ Egret提供了一套默认的资源加载管理模块，在"RES"这个命名空�
 		{"name":"bgImage","type":"img","url":"assets/bg.jpg"},
 		{"name":"egretIcon","type":"img","url":"assets/egret_icon.png"},
         {"name":"description","type":"json","url":"config/description.json"}
->	],
->
->"groups":
+	],
+
+"groups":
 >	[
 >        {"name":"preload","keys":"bgImage,egretIcon"}
 >	]
