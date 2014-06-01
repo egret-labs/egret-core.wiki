@@ -75,7 +75,12 @@ RES一共含有三种资源获取方式：
 * **RES.ResourceItem.TYPE_FONT(font)**：解析为egret.BitmapTextSpriteSheet对象
 * **RES.ResourceItem.TYPE_SOUND()**：解析为egret.Sound对象
 
+### 7. 如何扩展文件格式以及自定义文件解析器？
+自定义解析器请参考内置解析器的写法，继承自AnalyzerBase实现相关接口即可。然后在调用RES.loadConfig()之前，使用下面的方式注入你的自定义解析器到框架内：
 
+><pre>egret.Injector.mapClass(RES.AnalyzerBase,YourAnalyzer,"yourType");</pre>
+
+这里的"yourType"就是你在配置中填写的那个type值。RES在加载时，会根据你填写的type值，调用你注入的对应解析器来加载解析文件。另外，这种注入方式同样也支持替换掉默认的内置解析器.例如把第三个参数"yourType"改成RES.ResourceItem.TYPE_IMAGE,默认的图片解析器就被替换掉了。
 
 ### 7. RES模块解决什么问题？
 
