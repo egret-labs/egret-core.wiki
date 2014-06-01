@@ -67,20 +67,15 @@ RES一共含有三种资源获取方式：
 
 ### 6. RES内置了哪些文件类型的解析器？
 目前RES内置支持的文件类型有：
-* **RES.ResourceItem.TYPE_BIN(bin)**：<br/>
-解析为原始的二进制文件
-* **RES.ResourceItem.TYPE_IMAGE(image)**：<br/>
-解析为egret.Texture对象
-* **RES.ResourceItem.TYPE_TEXT(text)**：<br/>
-解析为string变量
-* **RES.ResourceItem.TYPE_JSON(json)**：<br/>
-解析为json对象
-* **RES.ResourceItem.TYPE_SHEET(sheet)**：<br/>
-解析为egret.SpriteSheet对象
-* **RES.ResourceItem.TYPE_FONT(font)**：<br/>
-解析为egret.BitmapTextSpriteSheet对象
-* **RES.ResourceItem.TYPE_SOUND()**：<br/>		
-解析为egret.Sound对象
+* **RES.ResourceItem.TYPE_BIN(bin)**：解析为原始的二进制文件
+* **RES.ResourceItem.TYPE_IMAGE(image)**：解析为egret.Texture对象
+* **RES.ResourceItem.TYPE_TEXT(text)**：解析为string变量
+* **RES.ResourceItem.TYPE_JSON(json)**：解析为json对象
+* **RES.ResourceItem.TYPE_SHEET(sheet)**：解析为egret.SpriteSheet对象
+* **RES.ResourceItem.TYPE_FONT(font)**：解析为egret.BitmapTextSpriteSheet对象
+* **RES.ResourceItem.TYPE_SOUND()**：解析为egret.Sound对象
+
+
 
 ### 7. RES模块解决什么问题？
 
