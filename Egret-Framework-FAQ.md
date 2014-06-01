@@ -13,7 +13,7 @@ TypeScript扩展了 JavaScript 的句法，所以任何现有的JavaScript程序
 > 以上内容节选自[维基百科](http://zh.wikipedia.org/wiki/TypeScript)
 
 ### 3. 为什么Egret采用TypeScript语言开发
-TypeScript是遵循 下一代 ECMAScript 标准（ ES6 ）的编程语言，同时通过强类型等更严格的语法检查机制来保证大型项目的可维护性。于此同时，由于 TypeScript 和 Flash ActionScript 3.0 的高度一致性，为了保证 Flash开发者的最低的迁移成本，Egret决定采用 TypeScript开发
+TypeScript是遵循 下一代 ECMAScript 标准（ ES6 ）的编程语言，而ES6同时也是JavaScript2规范，它通过强类型等更严格的语法检查机制来保证大型项目的可维护性，并且在未来可以无缝过渡到浏览器原生支持的JavaScript2。与此同时，由于 TypeScript 和 Flash ActionScript 3.0 的高度一致性，Egret采用 TypeScript开发也能保证 Flash开发者的最低的迁移成本，。
 
 ### 4. TypeScript 和 ActionScript 3.0 有什么区别
 
@@ -47,4 +47,4 @@ Egret是一个跨平台游戏框架，与JQuery等操作HTML标签的网页框�
 
 
 ### 10. AS3-TS Conversion Tool 是否意味着 Flash游戏能通过工具转换直接移植成 Egret游戏？
-答案是否定的。这个工具不是编译器，只是做简单的语法转换，并不保证转换后的代码100%能运行。因为语言特性和底层API限制，Egret无法做到跟Flash 100%兼容。所以开发者仍然需要学习Egret和TypeScript语法，尤其是注意跟Flash/AS3不兼容的地方。提供此工具主要是为了：快速将AS3里可复用的大量类库代码迁移到基于Egret的TypeScript代码。简而言之它只是一个解决体力活的工具。将绝大部分有规律的语法转换都自动完成(例如自动给变量加上this关键字，转换基本数据类型等)，剩下很小一小部分报错借助IDE提示，手动调整即可。在迁移AS3类库过程中，使用此工具能节约大量的时间。
+答案是否定的。这个工具不是编译器，只是做简单的语法转换，并不保证转换后的代码100%能运行。因为语言特性和底层API限制，Egret无法做到跟Flash 100%兼容。所以开发者仍然需要学习Egret和TypeScript语法，尤其要注意跟Flash/AS3不兼容的地方。提供此工具主要是为了：快速将AS3里可复用的大量类库代码迁移到基于Egret的TypeScript代码。简而言之它是一个解决体力活的工具。将绝大部分有规律的语法转换都自动完成(例如自动给变量加上this关键字，转换基本数据类型等)，剩下很小一部分报错借助IDE提示，手动调整即可。在迁移AS3类库过程中，使用此工具能节约大量的时间。
