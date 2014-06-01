@@ -98,6 +98,48 @@ var texture:egret.Texture = RES.getRes("icons.activity_10");</pre>
 其中scale9grid属性的四个值分别表示九宫格矩形的:x,y,width,height,与Flash里的九宫格参数表现一致。
 
 ### 9. 如何与GUI系统无缝桥接？
-通过前面的说明，相信大家已经明白了RES的基本思路：就是通过一个简短的唯一字符串，映射一个长url，文件类型以及其他参数。这样在代码里我们可以用非常优雅的方式来获取资源，只需要一个字符串短名，其他的初始化和参数配置都已经自动完成了。这样做还有个好处，隔离了具体的url，当需要制作多语言版本的资源时，只需要换一个配置文件，把url映射到其他文件，代码里引用的name字符串都无需修改。<p>
-虽然现在获取资源的方式已经很简洁了，但是没有预加载的资源仍需要异步回调的方式获取，还是略微不太方便，现在我们来实现最后一步优化，注入RES到GUI的UIAsset的解析器里，屏蔽掉所有异步加载的细节。
+通过前面的说明，相信大家已经明白了RES的基本思路：就是通过一个简短的唯一字符串，映射一个长url，文件类型以及其他参数。这样在代码里我们可以用非常优雅的方式来获取资源，只需要一个字符串短名，其他的初始化和参数配置都已经自动完成了。这样做还有个好处，隔离了具体的url，当需要制作多语言版本的资源时，只需要换一个配置文件，把url映射到其他文件，代码里引用的name字符串都无需修改。<p/>
+
+虽然现在获取资源的方式已经很简洁了，但是没有预加载的资源仍需要异步回调的方式获取，还是略微不太方便，现在我们来实现最后一步优化，注入RES到GUI的UIAsset解析器里，屏蔽掉所有异步加载的细节。
+
+首先，实现一个自定义的素材解析器AssetAdapter：
+><pre>class AssetAdapter implements egret.IAssetAdapter{
+    public getAsset(source:any,compFunc:Function,thisObject:any,oldContent:any):void{
+        var content:any = source;
+        if(source.prototype){
+            content = new source();
+        }
+        if(content instanceof egret.DisplayObject||content instanceof egret.Texture){
+            compFunc.call(thisObject,content,source);
+        }
+        else if(typeof(source)=="string"){
+            if(RES.hasRes(source)){
+                RES.getResAsync(source,onGetRes,this);
+            }
+            else{
+               RES.getResByUrl(source,onGetRes,this);
+            }
+            function onGetRes(data:any):void{
+                compFunc.call(thisObject,data,source);
+            }
+        }
+        else{
+            compFunc.call(thisObject,content,source);
+        }
+    }
+}
+</pre>
+关键就是这一句：RES.getResAsync(source,onGetRes,this);若传入的source是字符串，就调用RES去解析这个字符串,并回调结果。<p/>
+接下来我们在GUI初始化前加上这句，把我们自定义的AssetAdapter注入到框架内：
+><pre>egret.Injector.mapClass("egret.IAssetAdapter",AssetAdapter);</pre>
+
+做完这个注入后我们基本上就可以忘记RES的存在了。要显示一个位图，可以直接这样写：
+><pre>var sky:egret.UIAsset = new egret.UIAsset();
+sky.source = "bgImage";</pre>
+
+或前面提到的显示一个SpriteSheet里的一张子位图：
+><pre>var icon:egret.UIAsset = new egret.UIAsset();
+icon.source = "icons.activity_10";</pre>
+
+你不用关心它怎么加载的，不用写任何回调监听。直接把这个显示对象加到显示列表即可。
 
