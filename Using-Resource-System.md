@@ -6,17 +6,16 @@ Egret提供了一套默认的资源加载管理模块，在"RES"这个命名空�
 ### 2. RES配置文件格式
 这里我们以Egret模板项目的resource.json为例：
 >{<br/>
-"resources":
-	[
-		{"name":"bgImage","type":"img","url":"assets/bg.jpg"},
-		{"name":"egretIcon","type":"img","url":"assets/egret_icon.png"},
-        {"name":"description","type":"json","url":"config/description.json"}
-	],
-
->"groups":
-	[
-        {"name":"preload","keys":"bgImage,egretIcon"}
-	]
+"resources":<br/>
+	[<br/>
+		{"name":"bgImage","type":"img","url":"assets/bg.jpg"},<br/>
+		{"name":"egretIcon","type":"img","url":"assets/egret_icon.png"},<br/>
+        {"name":"description","type":"json","url":"config/description.json"}<br/>
+	],<br/>
+>"groups":<br/>
+	[<br/>
+        {"name":"preload","keys":"bgImage,egretIcon"}<br/>
+	]<br/>
 }
 
 ### 3. RES模块运行机制
