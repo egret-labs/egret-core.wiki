@@ -13,11 +13,11 @@ Egret提供了一套默认的资源加载管理模块，在"RES"这个命名空�
         {"name":"description","type":"json","url":"config/description.json"}
 	],
 
-"groups":
->	[
->        {"name":"preload","keys":"bgImage,egretIcon"}
->	]
->}
+>"groups":
+	[
+        {"name":"preload","keys":"bgImage,egretIcon"}
+	]
+}
 
 ### 3. RES模块运行机制
 
