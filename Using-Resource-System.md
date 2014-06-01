@@ -70,7 +70,7 @@ RES一共含有三种资源获取方式：
 
 RES.ResourceItem.TYPE_IMG:
 RES.ResourceItem.TYPE_IMG:
-RES.ResourceItem.TYPE_IMG:
+RES.ResourceItem.TYPE_IMG:RES.ResourceItem.TYPE_IMG:
 				
 		public static TYPE_BIN:string = "bin";
 		/**
