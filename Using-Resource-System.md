@@ -65,6 +65,17 @@ RES一共含有三种资源获取方式：
 * **RES.getResByUrl(url:string,compFunc:Function,thisObject:any,type:string=""):void** <br/>
 通过url获取不在配置中的资源，通常不建议使用这个接口，只有那些不合适填写在配置中，比如获取网络上其他服务器的资源时，才采用这种方式。
 
+前两种获取方式的name参数都对应配置文件里资源项的name属性。如果name对应的文件是SpriteSheet等含有多个子资源的类型，可以使用"."语法直接获取到子资源。例如配置里有一个name为"icons"的SpriteSheet文件，它里面含有一个"activity_10"的子位图，我们要获取这个子位图。以下两种写法是等效的：
+><pre>var spriteSheet:egret.SpriteSheet = RES.getRes("icons");
+var texture = spriteSheet.getTexture("activity_10");
+//等同于这样取：
+var texture:egret.Texture = RES.getRes("icons.activity_10");</pre>
+
+这种方式在与GUI的UIAsset无缝桥接时将会非常有用。
+
+        
+RES.getRes("icons")返回的是SpriteSheet对象，而RES.getRes("icons.activity_10")返回的直接是那个子位图的Texture。
+
 ### 6. RES内置了哪些文件类型的解析器？
 目前RES内置支持的文件类型有：
 * **RES.ResourceItem.TYPE_BIN(bin)**：解析为原始的二进制文件
