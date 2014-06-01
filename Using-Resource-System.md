@@ -65,12 +65,35 @@ RES一共含有三种资源获取方式：
 * **RES.getResByUrl(url:string,compFunc:Function,thisObject:any,type:string=""):void** <br/>
 通过url获取不在配置中的资源，通常不建议使用这个接口，只有那些不合适填写在配置中，比如获取网络上其他服务器的资源时，才采用这种方式。
 
+### 6. RES内置了哪些文件类型的解析器？
+目前RES内置支持的文件类型有：
+
+RES.ResourceItem.TYPE_IMG:
+RES.ResourceItem.TYPE_IMG:
+RES.ResourceItem.TYPE_IMG:
+				
+		public static TYPE_BIN:string = "bin";
+		/**
+		 * 文本文件(解析为字符串)
+		 */		
+		public static TYPE_TXT:string = "txt";
+        /**
+         * JSON文件
+         */
+        public static TYPE_JSON:string = "json";
+        /**
+         * SpriteSheet文件
+         */
+        public static TYPE_SHEET:string = "sheet";
+        /**
+         * BitmapTextSpriteSheet文件
+         */
+        public static TYPE_FONT:string = "font";
+
+        public static TYPE_SOUND:string = "sound";
 
 
-### 6. RES模块解决什么问题？
-
-
-### 7. 如何自定义文件类型以及解析器？
+### 7. RES模块解决什么问题？
 
 
 ### 8. 如何与GUI系统无缝桥接？
