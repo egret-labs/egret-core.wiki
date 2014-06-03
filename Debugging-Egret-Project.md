@@ -22,8 +22,8 @@
 
 ### 如何更新引擎代码
 * 如果开发者修改了 Egret引擎代码，或者更新了 Egret 的新版本，需要将 Egret 重新编译，Egret 对此提供了两种方式
-1. 执行 ``` npm install egret -g ``` 重新安装 Egret
-2. 修改环境变量，添加 EGRET_PATH 属性，将属性值设置为 Egret 的路径
+  1. 执行 ``` npm install egret -g ``` 重新安装 Egret
+  2. 修改环境变量，添加 EGRET_PATH 属性，将属性值设置为 Egret 的路径
 * 上述两种方式任意执行一种之后，执行 ``` egret build {project_name} -e ``` ，会在构建项目的同时对 Egret 进行编译
 
 ### 如何进行断点调试
