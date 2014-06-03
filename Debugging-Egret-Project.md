@@ -16,6 +16,16 @@
 ### 如何在控制台输出
 * 在 JavaScript / TypeScript 代码中输入 ```console.log ("Hello,World");```即可
 
+### 如何编译项目代码
+* 开发者修改完 TypeScript 代码后，应执行 ``` egret build {project_name} ``` 命令进行构建，将 TypeScript 编译为 JavaScript
+* 开发者执行 ``` egret create ``` 命令创建一个新项目时，会在内部执行一次 ``` build ``` 命令，所以创建新项目无需编译
+
+### 如何更新引擎代码
+* 如果开发者修改了 Egret引擎代码，或者更新了 Egret 的新版本，需要将 Egret 重新编译，Egret 对此提供了两种方式
+1. 执行 ``` npm install egret -g ``` 重新安装 Egret
+2. 修改环境变量，添加 EGRET_PATH 属性，将属性值设置为 Egret 的路径
+* 上述两种方式任意执行一种之后，执行 ``` egret build {project_name} -e ``` ，会在构建项目的同时对 Egret 进行编译
+
 ### 如何进行断点调试
 * 在 JavaScript 控制台中打开 source 面板
 * 打开特定的源代码文件，双击特定代码行，进行断点调试
@@ -26,3 +36,5 @@
 * 设置->工具->JavaScript控制台
 * 在JavaScript控制台（右下角）设置（齿轮图标）-> 常用 -> 禁用浏览器缓存
 * 当进行好上述设置之后，只要JavaScript控制台处于打开状态，Chrome就不会从缓存中读取任何内容
+
+
