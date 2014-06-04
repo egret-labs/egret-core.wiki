@@ -1,8 +1,9 @@
 ### 1.安装node.js开发环境：
-Egret项目依赖于node.js环境，node.js是一个基于Chrome JavaScript运行时建立的一个平台，用来方便地搭建快速的，易于扩展的网络应用。通过安装node.js，Egret游戏开发者就能够实现一个本地化的Web服务器环境，实现Egret游戏项目的本地部署，运行和调试。
-在[node.js官网](http://nodejs.org/download)下载并安装node.js 0.10+版本  
+Egret项目依赖于node.js环境。开发者请先下载并安装 nodejs环境
+* 在[node.js官网](http://nodejs.org/download)下载并安装node.js
+* 启动命令行，执行 ```node``` 和 ```npm```，若未提示找不到命令，则表示安装成功
+[扩展阅读:什么是 node.js，为什么 Egret 需要它](Egret-Framework-FAQ)
 
-安装成功后，启动命令行，并执行 ```node``` 和 ```npm```，若未提示找不到命令，则表示安装成功
 
 #### Node.js安装失败解决方案
 * 部分MacOS 安装nodejs的pkg安装包时会显示安装失败，可以通过下载nodejs源代码手动编译解决
