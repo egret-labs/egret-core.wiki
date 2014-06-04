@@ -1,4 +1,4 @@
-### 1.安装node.js开发环境：
+### 步骤一.安装node.js开发环境：
 Egret项目依赖于node.js环境。开发者请先下载并安装 nodejs环境
 
 [扩展阅读:什么是 node.js，为什么 Egret 需要它](Egret-Framework-FAQ#12%E4%BB%80%E4%B9%88%E6%98%AFnodejs%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8egret%E9%9C%80%E8%A6%81%E5%AE%89%E8%A3%85nodejs)
@@ -45,7 +45,7 @@ npm help npm     involved overview
 * 部分MacOS 安装nodejs的pkg安装包时会显示安装失败，可以通过下载nodejs源代码手动编译解决
 * 部分Windows安装完成后直接在cmd里输入node和npm，可能会提示找不到该命令。是由于新增的Path路径需要重启才能生效。重启或使用node和npm的绝对路径来运行命令即可。
 
-### 2.安装TypeScript：
+### 步骤二.安装TypeScript：
 当 node.js安装成功后，``` node ``` 和 ```npm ``` 命令就可以使用了。
 
 打开命令行，执行```npm install -g typescript```安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
@@ -66,19 +66,19 @@ Examples: tsc hello.ts
           tsc @args.txt
 ```
 
-### 3.准备一个TypeScript代码编辑器
+### 步骤三.准备一个TypeScript代码编辑器
 
 Egret可以使用任何支持 TypeScript语言的编辑器，包括：
 * WebStorm [官方下载地址](http://www.jetbrains.com/webstorm/) 【官方推荐】
 * Microsoft Visual Studio 2012 + TypeScript插件
 * Sublime Text + TypeScript插件
 
-### 4.安装一个HTTP服务器（可选）
+### 步骤四.安装一个HTTP服务器（可选）
 MacOS用户可以使用系统自带的服务器，Windows用户推荐采用[XMAPP](https://www.apachefriends.org/download.html)
 
 用户也可以跳过这个步骤，使用Egret内置的基于Node.js的简单HTTP服务器。但是为了保证更好的开发体验，Egret建议用户安装上述较为成熟的HTTP服务器
 
-### 5.安装 Chrome 浏览器（可选）
+### 步骤五.安装 Chrome 浏览器（可选）
 Egret可以运行在绝大多数的现代浏览器上，但是 Egret 目前推荐开发者使用 Chrome 作为主要的开发和调试环境。
 * 打开Chrome浏览器
 * 设置->工具->JavaScript控制台
@@ -87,7 +87,7 @@ Egret可以运行在绝大多数的现代浏览器上，但是 Egret 目前推�
 当进行好上述设置之后，只要JavaScript控制台处于打开状态，就不会有浏览器缓存，方便调试
 
 
-### 6.下载并安装 Egret
+### 步骤六.下载并安装 Egret
 
 * 将Egret下载并解压至操作系统中的任意位置，启动一个命令行终端，输入以下命令
 
@@ -113,7 +113,7 @@ command 列表:
 
 
 
-### 7.创建新项目
+### 步骤七.创建新项目
 当上述步骤全部完成时，表示 Egret 已经安装成功！您可以访问[这里](Create-New-Project)创建您的第一个 Egret 游戏项目！
 
 
