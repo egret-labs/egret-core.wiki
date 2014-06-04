@@ -53,7 +53,15 @@ MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` �
 
 如果由于网络问题导致的安装速度很慢，请使用 ``` npm install -g typescript --registry=http://r.cnpmjs.org ``` 命令，访问国内镜像版进行安装
 
-安装成功后，执行 `tsc`命令，如果没有提示找不到该命令，则表明安装成功
+安装成功后，执行 `tsc`命令，您应该看见如下界面
+```
+Version 1.0.1.0
+Syntax:   tsc [options] [file ..]
+
+Examples: tsc hello.ts
+          tsc --out foo.js foo.ts
+          tsc @args.txt
+```
 
 ### 3.安装一个JavaScript IDE，推荐 WebStorm
 安装WebStorm开发环境：
