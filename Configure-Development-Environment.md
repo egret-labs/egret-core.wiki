@@ -43,9 +43,11 @@ npm help npm     involved overview
 * 部分Windows安装完成后直接在cmd里输入node和npm，可能会提示找不到该命令。是由于新增的Path路径需要重启才能生效。重启或使用node和npm的绝对路径来运行命令即可。
 
 ### 2.安装TypeScript：
-命令行运行
-`npm install -g typescript`
-安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
+当 node.js安装成功后，``` node ``` 和 ```npm ``` 命令就可以使用了。
+
+打开命令行，执行```npm install -g typescript```安装TypeScript，具体可以参见[TypeScript官网](http://www.typescriptlang.org)
+
+> ```npm install```命令的作用是在开发者的系统中安装指定的node.js库，```typescript```是库的名称，```-g```代表将这个库安装到全局路径
 
 MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` 命令确保权限
 
