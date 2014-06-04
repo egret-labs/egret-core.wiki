@@ -1,17 +1,3 @@
-Current Version: 1.0.0 beta
-
-
-简介
-----------------
-
-Egret Command Line Tools简称简称Egret CLT，是用于创建、编译Egret项目，包含一系列命名操作的脚本集合。
-
-
-
-如何使用Egret Command Line Tools创建新项目
---------------------
-
-
 
 #### 前期准备
 * 确认您已经完成[配置 Egret 开发环境](Configure-Development-Environment)的全部内容。
