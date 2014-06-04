@@ -14,26 +14,15 @@ Egret Command Line Tools简称简称Egret CLT，是用于创建、编译Egret项
 
 
 #### 前期准备
-* Node.js环境。如果您没有准备好Node.js环境，请参考[这篇文章](Configure-Development-Environment)
+* 确认您已经完成[配置 Egret 开发环境](Configure-Development-Environment)的全部内容。
 
-#### 步骤一：下载并安装 Egret
-
-* 将Egret下载并解压至操作系统中的任意位置，启动一个命令行终端，在该目录下下输入
-``` npm install -g ```
-* 安装成功后，执行 ``` egret ```命令，如果能正确显示帮助信息，则表示安装成功
-
-> 如果上述命令执行失败，请先查看
-> * 当前目录是否是 Egret目录（该目录下存在一个名为 ```package.json``` 的文件）
-> * 系统当前用户是否有管理员权限
-
-
-#### 步骤二：创建新项目
+#### 步骤一：创建新项目
 在系统的任意目录下执行以下脚本
 ``` egret create HelloEgret ```
 
 > 参与 Egret Prerelease 的开发者请在执行脚本前，删除 EGRET_PATH 环境变量，并重启终端
 
-#### 步骤三：运行项目
+#### 步骤二：运行项目
 执行以下脚本
 ``` egret startserver HelloEgret ```
 该脚本会在当前目录下启动一个HTTP Server（默认端口3000），并打开默认浏览器运行项目
