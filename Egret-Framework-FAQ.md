@@ -49,5 +49,12 @@ Egret是一个跨平台游戏框架，与JQuery等操作HTML标签的网页框�
 ### 10. AS3-TS Conversion Tool 是否意味着 Flash游戏能通过工具转换直接移植成 Egret游戏？
 答案是否定的。这个工具不是编译器，只是做简单的语法转换，并不保证转换后的代码100%能运行。因为语言特性和底层API限制，Egret无法做到跟Flash 100%兼容。所以开发者仍然需要学习Egret和TypeScript语法，尤其要注意跟Flash/AS3不兼容的地方。提供此工具主要是为了：快速将AS3里可复用的大量类库代码迁移到基于Egret的TypeScript代码。简而言之它是一个解决体力活的工具。将绝大部分有规律的语法转换都自动完成(例如自动给变量加上this关键字，转换基本数据类型等)，剩下很小一部分报错借助IDE提示，手动调整即可。在迁移AS3类库过程中，使用此工具能节约大量的时间。
 
-### 11.我是一名JavaScript开发者，完全不了解 TypeScript语言，请问Egret可以直接用JS写游戏么
+### 11.我是一名JavaScript开发者，完全不了解 TypeScript语言，请问Egret可以直接用JS写游戏么？
 可以，但是 Egret 建议开发者在处理中大型项目时 使用 TypeScript 编写，以更好的维护代码质量
+
+
+### 12.什么是node.js，为什么使用Egret需要安装node.js？
+node.js是一个基于Chrome JavaScript运行时建立的一个平台，用来方便地搭建快速的，易于扩展的应用。开发者只需要会编写 JavaScript脚本，就能完成跨平台 ( Win / Mac / Linux ）的开发。
+
+Egret的全部命令脚本（ 如 创建新项目、编译代码、压缩代码、发布为 NativeApp等）都是基于node.js编写的，
+TypeScript语言的编译器 ( tsc ) 也是运行在 node.js平台上的。所以开发者应在使用 Egret 前安装 node.js
