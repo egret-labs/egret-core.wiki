@@ -1,7 +1,39 @@
 ### 1.安装node.js开发环境：
 Egret项目依赖于node.js环境。开发者请先下载并安装 nodejs环境
 * 在[node.js官网](http://nodejs.org/download)下载并安装node.js
-* 启动命令行，执行 ```node``` 和 ```npm```，若未提示找不到命令，则表示安装成功
+* 启动命令行，执行 ```node``` 您应该看见如下界面
+
+```
+>
+```
+如果您的命令行输出 ``` 找不到该命令 node ```，则表示安装失败，请参见下文 Node.js安装失败解决方案
+
+* 执行 ``` Ctrl + C ``` 退出命令行，执行 ``` npm ``` 您应该看见如下界面
+
+```
+Usage: npm <command>
+
+where <command> is one of:
+    add-user, adduser, apihelp, author, bin, bugs, c, cache,
+    completion, config, ddp, dedupe, deprecate, docs, edit,
+    explore, faq, find, find-dupes, get, help, help-search,
+    home, i, info, init, install, isntall, issues, la, link,
+    list, ll, ln, login, ls, outdated, owner, pack, prefix,
+    prune, publish, r, rb, rebuild, remove, repo, restart, rm,
+    root, run-script, s, se, search, set, show, shrinkwrap,
+    star, stars, start, stop, submodule, tag, test, tst, un,
+    uninstall, unlink, unpublish, unstar, up, update, version,
+    view, whoami
+
+npm <cmd> -h     quick help on <cmd>
+npm -l           display full usage info
+npm faq          commonly asked questions
+npm help <term>  search for help on <term>
+npm help npm     involved overview
+```
+
+如果您的命令行输出 ``` 找不到该命令 npm ```，则表示安装失败，请参见下文 Node.js安装失败解决方案
+
 
 [扩展阅读:什么是 node.js，为什么 Egret 需要它](Egret-Framework-FAQ#12%E4%BB%80%E4%B9%88%E6%98%AFnodejs%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8egret%E9%9C%80%E8%A6%81%E5%AE%89%E8%A3%85nodejs)
 
