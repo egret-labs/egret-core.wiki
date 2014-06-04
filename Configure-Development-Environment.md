@@ -68,7 +68,7 @@ Examples: tsc hello.ts
 
 ### 步骤三.准备一个TypeScript代码编辑器
 
-Egret可以使用任何支持 TypeScript语言的编辑器，包括：
+Egret可以使用任何支持脚本语言的代码编辑器，包括：
 * WebStorm [官方下载地址](http://www.jetbrains.com/webstorm/) 【官方推荐】
 * Microsoft Visual Studio 2012 + TypeScript插件
 * Sublime Text + TypeScript插件
