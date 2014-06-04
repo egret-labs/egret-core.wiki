@@ -66,10 +66,12 @@ Examples: tsc hello.ts
           tsc @args.txt
 ```
 
-### 3.安装一个JavaScript IDE，推荐 WebStorm
-安装WebStorm开发环境：
-[官方下载地址](http://www.jetbrains.com/webstorm/)
-> 在WebStorm中，请勿开启FileWatcher进行自动编译
+### 3.准备一个TypeScript代码编辑器
+
+Egret可以使用任何支持 TypeScript语言的编辑器，包括：
+* WebStorm [官方下载地址](http://www.jetbrains.com/webstorm/) 【官方推荐】
+* Microsoft Visual Studio 2012 + TypeScript插件
+* Sublime Text + TypeScript插件
 
 ### 4.安装一个HTTP服务器（可选）
 MacOS用户可以使用系统自带的服务器，Windows用户推荐采用[XMAPP](https://www.apachefriends.org/download.html)
@@ -83,3 +85,35 @@ Egret可以运行在绝大多数的现代浏览器上，但是 Egret 目前推�
 * 在JavaScript控制台（右下角）设置（齿轮图标）-> 常用 -> 禁用浏览器缓存
 
 当进行好上述设置之后，只要JavaScript控制台处于打开状态，就不会有浏览器缓存，方便调试
+
+
+### 6.下载并安装 Egret
+
+* 将Egret下载并解压至操作系统中的任意位置，启动一个命令行终端，输入以下命令
+
+``` 
+cd ${egret_folder}
+npm install -g 
+```
+> 如果上述命令执行失败，请先查看
+> * 当前目录是否是 Egret目录（该目录下存在一个名为 ```package.json``` 的文件）
+> * 系统当前用户是否有管理员权限
+
+* 安装成功后，执行 ``` egret ```命令，如果能显示以下信息，则表示安装成功
+```
+用法: egret <command> [-v]
+command 列表:
+    build                         构建指定项目,编译指定项目的 TypeScript 文件
+    create                        创建新项目
+    startserver                   启动HttpServer,并在默认浏览器中打开指定项目
+参数列表:
+    -v                            打印详细日志
+使用 egret help <command> 了解各个 command 的细节
+```
+
+
+
+### 7.创建新项目
+当上述步骤全部完成时，表示 Egret 已经安装成功！您可以访问[这里](Create-New-Project)创建您的第一个 Egret 游戏项目！
+
+
