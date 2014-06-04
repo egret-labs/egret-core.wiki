@@ -37,12 +37,12 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 #### 步骤五：部署打包
 * 执行以下脚本，生成配置文件
 
-``` egret publish_to_native --config ```
+``` egret package_to_native -config ```
 
-上述脚本会在当前文件夹生成一个 publish_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径
+上述脚本会在当前文件夹生成一个 package_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径
 
 执行以下脚本
-``` egret publish_to_native publish_to_native.config ```
+``` egret package_to_native package_to_native.config ```
 
 如果您已经安装了 Android SDK，并确认您的Android设备与PC相连并打开了USB调试，您的应用会被自动安装进手机中，否则将会在当前目录下生成 apk 文件
 
