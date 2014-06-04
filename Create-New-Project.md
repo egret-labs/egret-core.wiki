@@ -18,6 +18,15 @@
 
 > 开发者也可以通过自己的HTTP服务器运行 Egret 项目
 
+#### 步骤三：修改项目代码
+
+> 下文以 WebStorm为例
+
+* 打开 WebStorm
+* 在 WebStorm的欢迎菜单中选择 Open Directory ，选择项目文件夹（即 HelloEgret ）
+* 在 WebStorm中修改 TypeScript 代码，并保存
+* 执行 ``` egret build HelloEgret ``` 编译代码 
+
 
 #### 项目结构
 上述脚本执行成功后，游戏项目的结构如下所示
