@@ -51,7 +51,7 @@ npm help npm     involved overview
 
 MacOS用户如果安装失败，请使用 ```sudo npm install -g typescript``` 命令确保权限
 
-如果出现由于众所周知的问题导致的无法安装，请使用 ``` npm install -g typescript --registry=http://r.cnpmjs.org ``` 访问npmjs的国内镜像版
+如果由于网络问题导致的安装速度很慢，请使用 ``` npm install -g typescript --registry=http://r.cnpmjs.org ``` 命令，访问国内镜像版进行安装
 
 安装成功后，执行 `tsc`命令，如果没有提示找不到该命令，则表明安装成功
 
