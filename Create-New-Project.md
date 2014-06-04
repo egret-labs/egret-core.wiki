@@ -38,7 +38,7 @@ system_global_node_module    // 操作系统的全局nodejs安装目录
 
 
 workspace    // egret工作空间
-  |-- your_project  // 游戏项目
+  |-- HelloEgret  // 游戏项目
         |-- src // 游戏代码目录
         |-- resources // 游戏资源目录
         |-- launcher // 游戏入口
