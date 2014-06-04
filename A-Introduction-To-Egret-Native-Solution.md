@@ -39,15 +39,12 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 
 ``` egret package_to_native -config ```
 
-上述脚本会在当前文件夹生成一个 package_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径
+上述脚本会在当前文件夹生成一个 package_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径。（注意：需要将签名文件放到当前目录，即与HelloEgret同级）
 
 执行以下脚本
 ``` egret package_to_native package_to_native.config ```
 
-如果您已经安装了 Android SDK，并确认您的Android设备与PC相连并打开了USB调试，您的应用会被自动安装进手机中，否则将会在当前目录下生成 apk 文件
-
-
-
+如果您已经安装了 Android SDK，并确认您的Android设备与PC相连并打开了USB调试，您的应用会被自动安装进手机中，否则将会在当前目录下生成 apk 文件。（注意：如果在设备调试时不能安装到手机中，麻烦查看下 egret_core/tools/lib/tools/package_to_native.js文件的第17行，如果是keyfile麻烦手动改成keystore并重新安装下egret。）
 
 开发规范与注意事项
 ---------------------
