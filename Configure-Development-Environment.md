@@ -3,7 +3,7 @@ Egret项目依赖于node.js环境。开发者请先下载并安装 nodejs环境
 * 在[node.js官网](http://nodejs.org/download)下载并安装node.js
 * 启动命令行，执行 ```node``` 和 ```npm```，若未提示找不到命令，则表示安装成功
 
-[扩展阅读:什么是 node.js，为什么 Egret 需要它](Egret-Framework-FAQ)
+[扩展阅读:什么是 node.js，为什么 Egret 需要它](Egret-Framework-FAQ#12%E4%BB%80%E4%B9%88%E6%98%AFnodejs%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8egret%E9%9C%80%E8%A6%81%E5%AE%89%E8%A3%85nodejs)
 
 
 #### Node.js安装失败解决方案
