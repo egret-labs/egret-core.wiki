@@ -18,6 +18,9 @@
 
 ### 如何编译项目代码
 * 开发者修改完 TypeScript 代码后，应执行 ``` egret build {project_name} ``` 命令进行构建，将 TypeScript 编译为 JavaScript
+
+> 请勿调用任何 以 "_" 开头的属性或者公开方法，如 ``` displayObject._x = 100; ```
+
 * 开发者执行 ``` egret create ``` 命令创建一个新项目时，会在内部执行一次 ``` build ``` 命令，所以创建新项目无需编译
 
 ### 如何更新引擎代码
