@@ -12,6 +12,7 @@
 * 您可以访问[这里](https://github.com/NeoGuo/html5-documents/tree/master/egret) 获取 Egret 的常用功能介绍和入门文档
 * Egret 为开发者常见的问题汇总了一份 [常见问题汇总FAQ](Egret-Framework-FAQ)，开发者遇到疑问时可以先访问这里查找答案
 * 针对 Flash ActionScript3.0 开发者，Egret 提供了 Flash ActionScript 3.0 API 与 Egret TypeScript API 的[对比参考](http://online.egret-labs.org/)。
+* [Egret代码规范](Egret-Coding-Specification)
 
 ## 进阶教程
 * [使用 Egret GUI 系统创建流式布局界面](Using GUI System)
