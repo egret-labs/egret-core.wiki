@@ -58,3 +58,9 @@ node.js是一个基于Chrome JavaScript运行时建立的一个平台，用来�
 
 Egret的全部命令脚本（ 如 创建新项目、编译代码、压缩代码、发布为 NativeApp等）都是基于node.js编写的，
 TypeScript语言的编译器 ( tsc ) 也是运行在 node.js平台上的。所以开发者应在使用 Egret 前安装 node.js
+
+### 13.Egret官方已经修复的问题，我应该如何更新？
+1. 下载Egret的新版本，或者使用 git pull 来更新引擎代码
+2. 在命令行中 进入 egret 目录，执行 ```npm install -g``` 重新安装 Egret
+3. 重新编译你的项目，执行 ``` egret build {your_project} -e ```
+> 注意，更新 egret 后请务必不要忽略 -e 参数，此命令是在构建项目的同时编译一次引擎代码
