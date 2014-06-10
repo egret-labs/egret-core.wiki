@@ -24,10 +24,7 @@
 * 开发者执行 ``` egret create ``` 命令创建一个新项目时，会在内部执行一次 ``` build ``` 命令，所以创建新项目无需编译
 
 ### 如何更新引擎代码
-* 如果开发者修改了 Egret引擎代码，或者更新了 Egret 的新版本，需要将 Egret 重新编译，Egret 对此提供了两种方式
-  1. 执行 ``` npm install egret -g ``` 重新安装 Egret
-  2. 修改环境变量，添加 EGRET_PATH 属性，将属性值设置为 Egret 的路径
-* 上述两种方式任意执行一种之后，执行 ``` egret build {project_name} -e ``` ，会在构建项目的同时对 Egret 进行编译
+参见 [这里](Egret-Framework-FAQ#13egret%E5%AE%98%E6%96%B9%E5%B7%B2%E7%BB%8F%E4%BF%AE%E5%A4%8D%E7%9A%84%E9%97%AE%E9%A2%98%E6%88%91%E5%BA%94%E8%AF%A5%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0)
 
 ### 如何进行断点调试
 * 在 JavaScript 控制台中打开 source 面板
