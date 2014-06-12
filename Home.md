@@ -18,7 +18,7 @@
 * [使用 Egret GUI 系统创建流式布局界面](Using GUI System)
 * [使用 Egret 的资源加载机制](Using Resource System)
 * [高性能 Egret 游戏指南](High-Performance-HTML5-Game)
-* [Egret Native 解决方案](A Introduction To Egret Native Solution)
+* [Egret Native 解决方案](An Introduction To Egret Native Solution)
 
 ## 内容反馈
 您可以在 [Egret Issue Page](https://github.com/egret-team/egret/issues) 或 [开发者论坛](http://bbs.egret-labs.org) 报告您所发现的问题以及改进建议。
