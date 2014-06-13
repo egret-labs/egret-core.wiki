@@ -39,7 +39,11 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 
 ``` egret package_to_native -config ```
 
-上述脚本会在当前文件夹生成一个 package_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径。（注意：需要将签名文件放到当前目录，即与HelloEgret同级）
+上述脚本会在当前文件夹生成一个 package_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径。
+
+> 注意
+* 签名文件需要放在脚本执行当前目录
+* 配置文件中的 ```egret-native``` 字段指的是 egret-android-support 项目中的 ``` EgretFrameworkNative ``` 文件夹，其中应包括一个 ``` apktool.yml``` 文件
 
 执行以下脚本
 ``` egret package_to_native package_to_native.config ```
