@@ -3,7 +3,7 @@
 本文基于 Flash Builder 4.6 ( Eclipse 3.8 ) 撰写
 
 ### 概述
-Egret 目前暂时没有官方的 Eclipse 支持，通过 一个 [TypeScript Eclipse插件](是https://github.com/palantir/eclipse-typescript) 实现对 Eclipse 的支持
+Egret 目前暂时没有官方的 Eclipse 支持，通过 一个 [TypeScript Eclipse插件](https://github.com/palantir/eclipse-typescript) 实现对 Eclipse 的支持
 
 ### 功能清单
 * 自动提示
