@@ -54,9 +54,12 @@ RES.loadGroup("preload");</pre>
 RES.loadGroup("loading",1);
 RES.loadGroup("preload",0);</pre>
 
-若资源组无法预先配置在文件中，需要运行时才能动态确定的，我们可以通过调用RES.createGroup(name:string,keys:Array<string>)方法，动态创建一个资源组，再加载它。
+### 5. 如何运行时动态创建资源组？
+若资源组无法预先配置在文件中，需要运行时才能动态确定的，我们可以通过调用RES.createGroup(groupName:string,keys:Array<string>)方法，动态创建一个资源组，再加载它。
 
-### 5. 如何获取资源？(三种获取方式以及如何直接获取文件中的子资源)
+groupName是要创建的资源组组名。keys这个资源组包含的资源列表。里面的key对应配置文件里的name属性或一个资源组名，若key是资源组名将类似合并资源组的功能。你可以同时传入多个已存在资源组名，合并成一个新资源组，再调用loadGroup()一次加载完。注意：createGroup()方法是基于已存在的配置属性操作的，调用这个方法前请先确认RES的配置文件已经加载完成了。也就是在监听到ResourceEvent.CONFIG_COMPLETE事件之后。
+
+### 6. 如何获取资源？(三种获取方式以及如何直接获取文件中的子资源)
 RES一共含有三种资源获取方式：
 * **RES.getRes(name:string):any** <br/>
 同步获取资源 这种方式只能获取已经缓存过的资源，例如之前调用过loadGroup()被预加载的资源。
@@ -73,16 +76,14 @@ var texture:egret.Texture = RES.getRes("icons.activity_10");</pre>
 
 这种方式在与GUI的UIAsset无缝桥接时将会非常有用。
 
-### 6. 资源的缓存机制
+### 7. 资源的缓存机制
 
 resources节点下配置的每个资源加载项，在第一次加载成功时会用name属性作为key缓存下来。以后再请求它时，都直接从缓存里取。如果有两个组都含有一个资源，第二个组再加载这个资源时，也会直接从缓存里得到结果，不会重复发起加载请求。
 
-### 7. 如何销毁缓存的资源？
+### 8. 如何销毁缓存的资源？
 Resource在第一次加载资源后，会缓存下来这个资源。使用RES.destroyRes(name:string):boolean，传入资源文件的name，即可清理对应的缓存。如果要销毁通过RES.getResByUrl(url)加载的资源，传入url作为name即可。<p/>
 由于目前JS里没有弱引用字典，无法实现资源的自动回收，所以还需要手动去销毁缓存的资源。未来ECMAScript 6普及后，会有WeakMap类，那时我们将不再需要手动清理缓存的资源。
 
-### 8. 如何运行时动态创建资源组？
-使用RES.createGroup(groupName:string,keys:Array<string>,override:boolean = false):boolean可以运行时创建资源组。groupName是要创建的资源组组名。keys这个资源组包含的资源列表。里面的key对应配置文件里的name属性或一个资源组名，后者类似于合并资源组的功能。你可以同时传入多个已存在资源组名，合并成一个新资源组，再调用loadGroup()一次加载完。注意：createGroup()方法是基于已存在的配置属性操作的，调用这个方法前请先确认RES的配置文件已经加载完成了。也就是在监听到ResourceEvent.CONFIG_COMPLETE事件之后。
 
 ### 9. RES内置了哪些文件类型的解析器？
 目前RES内置支持的文件类型有：
