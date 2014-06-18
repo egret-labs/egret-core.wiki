@@ -81,7 +81,10 @@ resources节点下配置的每个资源加载项，在第一次加载成功时�
 Resource在第一次加载资源后，会缓存下来这个资源。使用RES.destroyRes(name:string):boolean，传入资源文件的name，即可清理对应的缓存。如果要销毁通过RES.getResByUrl(url)加载的资源，传入url作为name即可。<p/>
 由于目前JS里没有弱引用字典，无法实现资源的自动回收，所以还需要手动去销毁缓存的资源。未来ECMAScript 6普及后，会有WeakMap类，那时我们将不再需要手动清理缓存的资源。
 
-### 8. RES内置了哪些文件类型的解析器？
+### 8. 如何运行时动态创建资源组？
+使用RES.createGroup(groupName:string,keys:Array<string>,override:boolean = false):boolean可以运行时创建资源组。groupName是要创建的资源组组名。keys这个资源组包含的资源列表。里面的key对应配置文件里的name属性或一个资源组名，后者类似于合并资源组的功能。你可以同时传入多个已存在资源组名，合并成一个新资源组，再调用loadGroup()一次加载完。注意：createGroup()方法是基于已存在的配置属性操作的，调用这个方法前请先确认RES的配置文件已经加载完成了。也就是在监听到ResourceEvent.CONFIG_COMPLETE事件之后。
+
+### 9. RES内置了哪些文件类型的解析器？
 目前RES内置支持的文件类型有：
 * **RES.ResourceItem.TYPE_BIN(bin)**：解析为原始的二进制文件
 * **RES.ResourceItem.TYPE_IMAGE(image)**：解析为egret.Texture对象
@@ -91,21 +94,21 @@ Resource在第一次加载资源后，会缓存下来这个资源。使用RES.de
 * **RES.ResourceItem.TYPE_FONT(font)**：解析为egret.BitmapTextSpriteSheet对象
 * **RES.ResourceItem.TYPE_SOUND()**：解析为egret.Sound对象
 
-### 9. 如何扩展文件格式以及自定义文件解析器？
+### 10. 如何扩展文件格式以及自定义文件解析器？
 自定义解析器请参考内置解析器的写法，继承自AnalyzerBase实现相关接口即可。然后在调用RES.loadConfig()之前，使用下面的方式注入你的自定义解析器到框架内：
 
 ><pre>egret.Injector.mapClass(RES.AnalyzerBase,YourAnalyzer,"yourType");</pre>
 
 这里的"yourType"就是你在配置中填写的那个type值。RES在加载时，会根据你填写的type值，调用你注入的对应解析器来加载解析文件。另外，这种注入方式同样也支持替换掉默认的内置解析器.例如把第三个参数"yourType"改成RES.ResourceItem.TYPE_IMAGE,默认的图片解析器就被替换掉了。
 
-### 10. 图片类型如何配置九宫格参数？
+### 11. 图片类型如何配置九宫格参数？
 
 图片类型的解析器是支持九宫格参数的，只要在资源项上加上"scale9grid"属性即可，示例：
 ><pre>{"name":"button","scale9grid":"22,0,10,60","type":"image","url":"assets/button.png"}</pre>
 
 其中scale9grid属性的四个值分别表示九宫格矩形的:x,y,width,height,与Flash里的九宫格参数表现一致。
 
-### 11. 如何与GUI系统无缝桥接？
+### 12. 如何与GUI系统无缝桥接？
 通过前面的说明，相信大家已经明白了RES的基本思路：就是通过一个简短的唯一字符串，映射一个长url，文件类型以及其他参数。这样在代码里我们可以用非常优雅的方式来获取资源，只需要一个字符串短名，其他的初始化和参数配置都已经自动完成了。这样做还有个好处，隔离了具体的url，当需要制作多语言版本的资源时，只需要换一个配置文件，把url映射到其他文件，代码里引用的name字符串都无需修改。<p/>
 
 虽然现在获取资源的方式已经很简洁了，但是没有预加载的资源仍需要异步回调的方式获取，还是略微不太方便，现在我们来实现最后一步优化，注入RES到GUI的UIAsset解析器里，屏蔽掉所有异步加载的细节。
