@@ -10,6 +10,7 @@
 
 ## 入门文档
 * 您可以访问[这里](https://github.com/NeoGuo/html5-documents/tree/master/egret) 获取 Egret 的常用功能介绍和入门文档
+* 教程：[如何使用Egret创作2048游戏](https://github.com/f111fei/2048egret/blob/master/%E4%BD%BF%E7%94%A8egret%E5%BC%80%E5%8F%912048.md)，感谢教程原作者[f111fei](https://github.com/f111fei)。
 * Egret 为开发者常见的问题汇总了一份 [常见问题汇总FAQ](Egret-Framework-FAQ)，开发者遇到疑问时可以先访问这里查找答案
 * 针对 Flash ActionScript3.0 开发者，Egret 提供了 Flash ActionScript 3.0 API 与 Egret TypeScript API 的[对比参考](http://online.egret-labs.org/)。
 * [Egret代码规范](Egret-Coding-Specification)
