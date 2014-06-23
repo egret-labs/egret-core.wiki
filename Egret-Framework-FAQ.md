@@ -72,4 +72,5 @@ TypeScript语言的编译器 ( tsc ) 也是运行在 node.js平台上的。所�
 
 ### 14.如何规避this引用错误引起的Bug？
 答：和Flash中this总是指向实例自身不同，JavaScript的this指向可能会发生变化，因为Egret是使用TypeScript，而TypeScript最终编译为JavaScript，所以开发者也要是否小心this指向引起的问题。(http://www.ibm.com/developerworks/cn/web/1207_wangqf_jsthis/)
+
 规避方式是，仔细阅读Egret的文档说明，需要传递this的地方就不能偷懒，比如addEventListener方法；官方禁止的方法也不要使用，比如setTimeout和setInterval，这两个方法的回调函数里this也会失效，请使用Egret的Ticker和Timer来代替。
