@@ -98,7 +98,7 @@ npm install -g
 > 如果上述命令执行失败，请先查看
 > ``` cd ${egret_folder} ``` 指的是在命令行中进入 Egret解压后的目录，假设把 Egret解压到了D盘 egret目录下，正确的命令应该是
 
-```
+> ```
 d:
 cd egret
 ```
