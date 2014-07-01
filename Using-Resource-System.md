@@ -22,6 +22,8 @@ Egret提供了一套默认的资源加载管理模块，在"RES"这个命名空�
 **resources**下是每一项资源的配置信息，name表示这个资源的唯一短名标识符，type表示资源类型，url是资源文件的路径。<p/>
 **groups**下是预加载资源组的配置，每项是一个资源组。name表示资源组的组名，keys表示这个资源组包含哪些资源，里面的逗号分隔的每一个字符串，都与**resources**下的资源name对应。同一个资源可以存在于多个资源组里。
 
+附上RES配置文件可视化管理工具：[ResTool ( beta )](http://download.egret-labs.org/?id=ResTool) ,
+
 ### 3. 如何初始化？
 
 调用RES.loadConfig()加载之前的resource.json配置文件即可完成初始化。loadConfig()第一个参数是resource.json文件的完整路径，第二个参数是resource.json里每个资源项url的前缀。例如配置里的bgImage资源项填的url是assets/bg.jpg，在这里实际加载时将会采用resources/assets/bg.jpg来加载:
