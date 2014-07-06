@@ -5,9 +5,9 @@
 
 Egret 为开发者提供了多种屏幕适配策略支持。首先我们先对屏幕适配策略相关的概念术语进行讲解
 
-* 设计尺寸： DesignSize 
 * 屏幕尺寸： ScreenWidth /ScreenHeight
 * 舞台尺寸： StageWidth / StageHeight 
+* 屏幕适配策略：EXACT_FIT / NO_BORDER / NO_SCALE / SHOW_ALL
 
 开发者应该牢记：在不同平台/不同浏览器中，应该遵守以下原则
 * 设计尺寸是游戏坐标系尺寸，是不变的
