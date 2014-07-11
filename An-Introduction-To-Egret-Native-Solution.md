@@ -14,6 +14,7 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 部署步骤
 --------------------
 请参看官方指引：
+
 <a name="android" id="android">
 [Android in Windows](http://docs.egret-labs.org/post/tools/native/androidforwindows.html)或者[Android in Mac OS X](http://docs.egret-labs.org/post/tools/native/androidformac.html)
 
