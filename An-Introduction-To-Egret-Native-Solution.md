@@ -13,43 +13,12 @@ Egret选择在1.0 beta版本推出之时也一并发布了Egret原生打包对�
 
 部署步骤
 --------------------
-#### 步骤一：安装 apktool
-* 下载apktool
-* 将下载后的文件夹添加至环境变量的PATH变量中
-* 在命令行执行 ``` apktool ```，确认安装成功
+请参看官方指引：
+<a name="android" id="android">
+[Android in Windows](http://docs.egret-labs.org/post/tools/native/androidforwindows.html)或者[Android in Mac OS X](http://docs.egret-labs.org/post/tools/native/androidformac.html)
 
-#### 步骤二：安装 Android SDK（可选）
-此步骤非必须，安装 Android SDK 主要是为了实现输出调试日志以及自动安装 apk文件到手机上
-* 下载 Android SDK
-* 将 {Android SDK}/platform-tools/添加至环境变量的PATH变量（可选）
-* 在命令行执行 ``` adb ```，确认安装成功
-
-#### 步骤三：下载 Egret Android Packager 
-* 在 [这里](https://github.com/egret-labs/egret-android-support) 下载 Egret Android Packager , 其中包含 EgretFrameworkNative文件夹，下述步骤需要此文件夹路径
-
-#### 步骤四：生成一个 Android应用签名
-* 安装 java jdk
-* 执行 ```keytool -genkey```生成一个签名
-
-### 步骤四：创建新项目
-``` egret create HelloEgret --runtime native```
-
-#### 步骤五：部署打包
-* 执行以下脚本，生成配置文件
-
-``` egret package_to_native -config ```
-
-上述脚本会在当前文件夹生成一个 package_to_native.config 文件，请在其中填写 项目路径、签名文件路径、签名密码、EgretFrameworkNative文件夹路径。
-
-> 注意
-* 签名文件需要放在脚本执行当前目录
-* 配置文件中的 ```egret-native``` 字段指的是 egret-android-support 项目中的 ``` EgretFrameworkNative ``` 文件夹，其中应包括一个 ``` apktool.yml``` 文件
-
-执行以下脚本
-``` egret package_to_native package_to_native.config ```
-
-如果您已经安装了 Android SDK，并确认您的Android设备与PC相连并打开了USB调试，您的应用会被自动安装进手机中，否则将会在当前目录下生成 apk 文件。
-> 注意：如果在设备调试时不能安装到手机中，可能是您的egret版本过低，请查看下 egret_core/tools/lib/tools/package_to_native.js文件的第17行，如果是keyfile请手动改成keystore并重新安装下egret。）
+<a name="ios" id="ios">
+[IOS in Max OS X](http://docs.egret-labs.org/post/tools/native/iosapp.html)
 
 开发规范与注意事项
 ---------------------
