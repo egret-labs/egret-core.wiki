@@ -1,4 +1,5 @@
-create_lib
+```
+egret module_create MyModule
 
 
 ```
@@ -18,3 +19,7 @@ LibFolder
           -- external-lib
 
 ```
+
+
+```
+egret module_add MyModule --project HelloEgret
