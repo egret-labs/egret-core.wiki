@@ -6,15 +6,17 @@ egret module_create MyModule
 LibFolder
 --src
 --bin
---egret_manifest.json
+--module_manifest.json
+     -- module_name
+     -- file_list
 
 ```
 
 ```
 --egret_manifest.json
     -- libs
-          -- name
-            -- filelist
+          -- module_name
+          -- file_list
     -- project
           -- external-lib
 
