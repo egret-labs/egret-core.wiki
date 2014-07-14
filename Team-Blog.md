@@ -1,7 +1,7 @@
 ```
 egret module_create MyModule
 
-
+```
 ```
 LibFolder
 --src
