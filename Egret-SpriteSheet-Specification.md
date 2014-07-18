@@ -6,8 +6,10 @@ SpriteSheet是由一组小图拼接成的大图，通常在GPU处理纹理的情
 	"file":"icons.png",
 	"frames":
 	{
-		"activity_1":{"x":158,"y":313,"w":75,"h":75,"offX":0,"offY":0,"sourceW":75,"sourceH":75},
-		"activity_10":{"x":239,"y":2,"w":76,"h":77,"offX":0,"offY":0,"sourceW":76,"sourceH":77}
+		"activity_1":
+		{"x":158,"y":313,"w":75,"h":75,"offX":0,"offY":0,"sourceW":75,"sourceH":75},
+		"activity_10":
+		{"x":239,"y":2,"w":76,"h":77,"offX":0,"offY":0,"sourceW":76,"sourceH":77}
 	}
 }</pre>
 
