@@ -31,4 +31,6 @@ SpriteSheet是由一组小图拼接成的大图，通常在GPU处理纹理的情
 * sourceW：原始图片的宽度
 * sourceH：原始图片的高度
 
+如果导出的offX=0,offY=0,sourceW=w,sourceH=h的话，导出时可以不传递这些参数，降低导出文件的体积
+
 若合图过程中没有剪裁透明边界或原始小图不包含透明边界，则offX，offY的值都为0.sourceW,sourceH就等于w，h的值。
