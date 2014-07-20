@@ -17,17 +17,22 @@
 如果出现类似情况，请确认开发者是否编写过如下的代码
 
 ````
-
 class Fighter extends egret.DisplayObjectContainer {
-
-
-public onEnterFrame():voi{
-    this.y += 20;
+    public onEnterFrame():voi{
+        this.y += 20;
+    }
 }
-
-
-}
-
-
-
 ```
+
+显然，在帧频降低的情况下，会导致游戏出现上述问题，开发者应该如此修改代码
+
+````
+class Fighter extends egret.DisplayObjectContainer {
+    public onEnterFrame( dt:number ):void{
+        this.y += 0.12 * dt; // dt表示从上一帧到现在经过的毫秒数
+    }
+}
+```
+这里的逻辑应该如此理解： 飞机的期望速度是6秒720像素，即1秒120像素，即 120 * ( dt / 1000) 像素。
+
+当开发者进行如此设置后，就会发现，无论游戏帧频被设置为多少，飞机都会恰好在6秒内完成720单位的移动，在这种情况下，帧频降低只会让飞机的飞行轨迹有一定的“跳跃感”，但是不会不会对游戏自身的节奏造成影响。
