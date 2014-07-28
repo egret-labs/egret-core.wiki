@@ -30,4 +30,18 @@ C:\Users\{username}\AppData\Roaming\npm\egret.cmd
 ``` 
 开发者可以通过 egret info 命令来获取egret 在npm上的安装路径。注意，安装路径并非可执行文件路径
 
-1. 当上述命令完成后，只要修改 TypeScript 文件，就会自动运行 egret build 命令，实现自动编译
+
+当上述命令完成后，只要修改 TypeScript 文件，就会自动运行 egret build 命令，实现自动编译
+
+
+## 使用 WebStorm 调试 egret 项目
+如果开发者不习惯使用 Chrome 浏览器进行调试，而是更希望在 IDE 里直接调试，可以遵循如下步骤进行设置
+1. 右键单击 launcher/index.html
+1. 单击 Debug "index.html"
+1. 如果是首次打开，会进入配置界面，默认设置即可
+1. 在弹出Chrome 浏览器后会提示安装一个 WebStorm 调试插件，遵循 WebStorm 向导在 Chrome Web Store 上安装即可
+1. 此时 WebStorm 就会接管 Chrome 的调试环境。但是此时调试的是 JavaScript 代码，无法进行 TypeScript断点调试
+1. 修改上述教程的 FileWatcher ，将参数修改为  ``` build -sourcemap ``` ，这样的话会在 bin-debug文件夹中生成 .js.map 文件。
+1. 映射文件生成之后，就可以在 WebStorm里直接对 TypeScript 代码进行断点调试了
+
+> 由于众所周知的原因，请调整好您的网络环境，再进行 WebStorm 插件的安装。此问题 Egret 官方团队会想办法解决。
