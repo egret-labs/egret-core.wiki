@@ -20,6 +20,14 @@ Working directory: $ProjectFileDir$   // 此名称可以复制粘贴，也可以
 ```
 
 
-> egret_global_path 在 windows 系统上一般是 ``` C:\Users\{username}\AppData\Roaming\npm\egret.cmd ``` ，在MacOS系统上一般是 ``` /usr/local/bin/egret ``` 。开发者可以通过 egret info 命令来获取egret 在npm上的安装路径。注意，安装路径并非可执行文件路径
+> egret_global_path 在 windows 系统上一般是 
+``` 
+C:\Users\{username}\AppData\Roaming\npm\egret.cmd 
+``` 
+在MacOS系统上一般是 
+``` 
+/usr/local/bin/egret 
+``` 
+开发者可以通过 egret info 命令来获取egret 在npm上的安装路径。注意，安装路径并非可执行文件路径
 
 1. 当上述命令完成后，只要修改 TypeScript 文件，就会自动运行 egret build 命令，实现自动编译
