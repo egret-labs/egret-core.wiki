@@ -3,6 +3,8 @@
 1. 安装 egret
 1. 执行 ``` egret create HelloEgret ``` ，创建一个名为 HelloEgret 的项目
 
+> 文本目前为草稿，只支持 MacOS WebStorm 8.0 环境，欢迎使用其他操作系统的开发者在开发者论坛中提出改进意见
+
 ## 配置自动编译环境
 
 1. 打开 WebStorm ， 选择 Open Dictionary ， 选择 HelloEgret 文件夹，打开该项目
