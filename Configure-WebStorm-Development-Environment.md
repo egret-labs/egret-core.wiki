@@ -8,7 +8,7 @@
 ## 配置自动编译环境
 
 1. 打开 WebStorm ， 选择 Open Dictionary ， 选择 HelloEgret 文件夹，打开该项目
-1. 打开 菜单栏中的 WebStorm -> Preferences ，在左侧菜单搜索输入框中输入 File Watchers，类型选择 custom
+1. 打开 菜单栏中的 WebStorm -> Preferences (MacOS) / Settings ( Windows ) ，在左侧菜单搜索输入框中输入 File Watchers，类型选择 custom
 1. 在右侧出现的 FileWatchers 面板中点击 + 号，添加一个 FileWatcher
 1. 在弹出的 New Watcher 面板中进行以下设置
 ```
