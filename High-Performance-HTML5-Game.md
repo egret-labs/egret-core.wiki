@@ -10,7 +10,7 @@
 
 ### 准备工作
 首先，开发者应该在自己的开发环境上模拟低端机环境，最简单的方法就是将游戏帧频从默认值60修改为15或者30。
-> egret 1.0.2之前的版本没有提供修改帧频的函数，开发者请自行hack，或者将引擎升级到github master版本，在 ``` egret_loader.js ``` 中修改 
+> egret 1.0.2之前的版本没有提供修改帧频的函数，开发者请自行hack，或者将引擎升级到 1.0 Final版本（1.0.3），在 ``` egret_loader.js ``` 中修改 
 ``` 
 context.deviceContext = new egret.HTML5DeviceContext(15) 
 ``` 
