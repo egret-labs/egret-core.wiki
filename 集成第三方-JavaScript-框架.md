@@ -1,3 +1,5 @@
+【此文章为草稿，欢迎开发者在开发者论坛中进行补充】
+
 Egret 项目采用 TypeScript 语言编写，TypeScript 语言自身是 JavaScript 的超集， 自身的编译器中已经包括了对 HTML 对象的处理，也就是说，在 Egret 项目中，直接使用 ``` document.getElementById() ``` 这样的 JavaScript 浏览器API是不需要任何调整的，直接在代码里编写即可。
 > 使用这种方法会使 Egret 在 Native方式运行时报错（因为 Native 环境中并没有 document 对象），但是如果开发者非常确认游戏只会在 HTML5平台发布，是可以这样调用的。
 
