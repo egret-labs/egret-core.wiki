@@ -31,6 +31,8 @@
 * 如果项目中是以DOM方式渲染，请使用最新DOM的第三库。并修改成
 ```context.rendererContext = new egret.HTML5DOMRenderer();```
 
+* 不再需要```egret.dom.initStage(context.stage);```
+
 * 如果游戏显示底部有部分不显示，请去掉body的overflow的样式。
 
 
