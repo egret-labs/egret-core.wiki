@@ -15,6 +15,7 @@
 ```egret build {your_project} -e```  	
 
 > { your_project } 指的是你的项目名
+
 > 举例，开发者的项目名为 HelloEgret ，那这里要输入 egret build HelloEgret -e ，而不是 egret build { HelloEgret } -e
 
 * 项目验证没问题后请删除index_1_1_copy.html以及egret_loader_1_1_copy.js。
