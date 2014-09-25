@@ -2,23 +2,25 @@
 
 ## 步骤 
 * 执行 egret upgrade 命令
-* 执行成功后，会生成一份新版本 index.html 和 egret_loader.js 对应的副本 index_1_1_copy.html 以及egret_loader_1_1_copy.js，请按照副本的写法修改对应文件。
 
-> 下图为html需要修改的部分，请修改index.html以及release.html。
+* 执行成功后，html文件内的gameDiv将会被替换成一个简单的div，原来的html会保存在对应的"copy_name.html"副本中。
+* 执行成功后，egret_loader.js将会被替换成最新版本的，原egret_loader.js代码保存在"copy_egret_loader.js"副本中。
+
+* 下图为html需要修改的部分。
 ![](upgrade/upgrade_1.1.0_1.png)
+> 如果原html里没有```<script src="launcher/egret_require.js"></script>```这段，将会被自动加上。
 
-> 下图egret_loader.js需要修改的部分
-![](upgrade/upgrade_1.1.0_2.png)
+
+* 下图为生成的副本文件
+![](upgrade/upgrade_1.1.0_3.png)
 
 
 * 再次编译一下项目
 ```egret build {your_project} -e```  	
 
-* 项目验证没问题后请删除index_1_1_copy.html以及egret_loader_1_1_copy.js。
+* 项目验证没问题后请删除副本文件。
 
 ## 注意事项
-* 请去掉egret_loader.js中
-```var canvas = document.getElementById(egret.StageDelegate.canvas_name);```
 
 * 如果项目中使用到了canvas.width、canvas.height，请使用	egret.MainContext.instance.stage.stageWidth和	egret.MainContext.instance.stage.stageHeight代替
 
