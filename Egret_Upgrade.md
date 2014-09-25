@@ -1,6 +1,8 @@
 # 升级 Egret 到 1.1.0 版本
 
 ## 步骤 
+* 执行完步骤后，请仔细阅读下“注意事项”和“改动日志”。
+
 * 执行 egret upgrade 命令
 
 * 执行成功后，html文件内的gameDiv将会被替换成一个简单的div，原来的html会保存在对应的"copy_name.html"副本中。
@@ -26,6 +28,8 @@
 * 项目验证没问题后请删除副本文件。
 
 ## 注意事项
+* 升级完毕后，舞台被还原为480*800，请自行修改项目中原来使用的值。
+
 * 如果项目中使用到了canvas.width、canvas.height，请使用	egret.MainContext.instance.stage.stageWidth和	egret.MainContext.instance.stage.stageHeight代替
 
 * 如果项目中是以DOM方式渲染，请使用最新DOM的第三库。并修改成
