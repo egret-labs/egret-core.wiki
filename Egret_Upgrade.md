@@ -1,12 +1,17 @@
 # 升级 Egret 到 1.1.0 版本
 
-## 步骤 
-* 执行完步骤后，请仔细阅读下“注意事项”和“改动日志”。
+## 改动日志
+* index.html 中去掉了 canvas 节点，现在 canvas节点是在 HTML5CanvasRenderer以及WebGLRenderer中生成。
+* egret_loader 中去掉了 
+```var canvas = document.getElementById("gameCanvas") ```  以及canvas相关代码。
+* 游戏主 canvas的id被修改为了 ``` egretCanvas ```
 
-
+## 升级步骤
 * 执行 egret upgrade 命令（如果已经执行过，请继续完成剩余步骤）。
+* 执行 egret upgrade 命令后，launcher 中的 index.html 和 egret_loader.js文件会被自动修改，同时原来的对应文件会被备份为 ``` copy_index.html ``` 和 ``` copy_egret_loader.js ``` ，开发者完成升级步骤之后，应手动将这些备份文件删除
 
 * 请检查html部分是否被修改。左边为原图，右边为修改后的图。
+> 在多数情况下，这个过程是自动完成的，开发者只需要确认结果是否正确即可
 ![](upgrade/upgrade_1.1.0_1.png)
 > 如果您项目原来在gameDiv中加入了其他的标签，请从副本中取出放到gameDiv标签的外面。
 
@@ -45,8 +50,4 @@
 * 如果游戏显示底部有部分不显示，请去掉body的overflow的样式。
 
 
-## 改动日志
-* index.html 中去掉了 canvas 节点，现在 canvas节点是在 HTML5CanvasRenderer以及WebGLRenderer中生成。
-* egret_loader 中去掉了 
-```var canvas = document.getElementById("gameCanvas") ```  以及canvas相关代码。
-* 游戏主 canvas的id被修改为了 ``` egretCanvas ```
+
