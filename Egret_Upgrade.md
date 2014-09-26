@@ -49,3 +49,4 @@
 * index.html 中去掉了 canvas 节点，现在 canvas节点是在 HTML5CanvasRenderer以及WebGLRenderer中生成。
 * egret_loader 中去掉了 
 ```var canvas = document.getElementById("gameCanvas") ```  以及canvas相关代码。
+* 游戏主 canvas的id被修改为了 ``` egretCanvas ```
