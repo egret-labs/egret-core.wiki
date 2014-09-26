@@ -6,14 +6,16 @@
 
 * 执行 egret upgrade 命令（如果已经执行过，请继续完成剩余步骤）。
 
-* 请查看html部分是否被修改。左边为原图，右边为修改后的图。
+* 请检查html部分是否被修改。左边为原图，右边为修改后的图。
 ![](upgrade/upgrade_1.1.0_1.png)
-> 如果原html里没有```<script src="launcher/egret_require.js"></script>```这段，将会被自动加上。
+> 如果您项目原来在gameDiv中加入了其他的标签，请从副本中取出放到gameDiv标签的外面。
 
 
-* 舞台被还原为480*800，请自行改回项目中原来使用的值。
+* 舞台被还原为480 * 800，请从副本中取出原来使用的值并修改（如果项目是480 * 800则跳过此步）。
 
-* 检查适配策略是否为原适配策略，如果不是请自行修改。
+* 适配策略被还原为默认策略，请从副本中取出原来使用的适配策略代码并修改。
+> 如果您项目中原来使用的“new egret.FixedWidth()”、“new egret.NoScale()”等旧适配策略，请按“egret_loader.js”最新的适配策略修改。
+
 
 * 再次编译一下项目
 ```egret build {your_project} -e```  	
@@ -37,7 +39,8 @@
 * 如果项目中是以DOM方式渲染，请使用最新DOM的第三库。并修改成
 ```context.rendererContext = new egret.HTML5DOMRenderer();```
 
-* 不再需要```egret.dom.initStage(context.stage);```
+
+	不再需要```egret.dom.initStage(context.stage);```
 
 * 如果游戏显示底部有部分不显示，请去掉body的overflow的样式。
 
