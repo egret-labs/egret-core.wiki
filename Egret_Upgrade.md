@@ -48,6 +48,7 @@
 	不再需要```egret.dom.initStage(context.stage);```
 
 * 如果游戏显示底部有部分不显示，请去掉body的overflow的样式。
-
+* 由于 canvas的id进行了修改，如果开发者之前有 ``` document.getElementById("gameCanvas") ``` 的写法，请改为 ``` document.getElementById("egretCanvas") ```
+* 如果经过上述步骤，无论如何都无法升级成功，请使用 ``` egret create ``` 创建一个新项目，并将代码和资源复制到新项目中
 
 
